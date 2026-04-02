@@ -8,6 +8,8 @@ public class BesessionApplication {
 
 	public static void main(String[] args) {
 		SpringApplication.run(BesessionApplication.class, args);
+
+		System.out.println("!");
 	}
 
 }
